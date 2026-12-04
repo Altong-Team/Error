@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+
+Host: https://www.altong.com
+Sitemap: https://www.altong.com/sitemap.xml

@@ -1,0 +1,47 @@
+{
+  "ko": {
+    "locale": "ko_KR",
+    "title": "알통 :: 지식공유 플랫폼",
+    "description": "알통 | 지식공유 플랫폼 알통은 인터넷 상의 모든 지식·정보에 가치를 부여, 그 가치를 기여자들과 공유하는 수익형 지식공유 플랫폼입니다.",
+    "openGraphTitle": "알통 | 지식공유 플랫폼",
+    "openGraphDescription": "알통은 인터넷 상의 모든 지식·정보에 가치를 부여, 그 가치를 기여자들과 공유하는 수익형 지식공유 플랫폼입니다.",
+    "siteName": "알통",
+    "image": "https://www.altong.com/image/V2/Notice/og-image.png"
+  },
+  "en": {
+    "locale": "en_US",
+    "title": "Altong :: Knowledge Sharing Platform",
+    "description": "Altong is a revenue-sharing knowledge platform that gives value to all knowledge and information on the internet and shares that value with contributors.",
+    "openGraphTitle": "Altong | Knowledge Sharing Platform",
+    "openGraphDescription": "Altong is a revenue-sharing knowledge platform that gives value to all knowledge and information on the internet and shares that value with contributors.",
+    "siteName": "Altong",
+    "image": "https://www.altong.com/image/V2/Notice/og-image.png"
+  },
+  "zh": {
+    "locale": "zh_CN",
+    "title": "Altong :: 知识共享平台",
+    "description": "Altong 是一个收益型知识共享平台，为互联网上的所有知识和信息赋予价值，并与贡献者分享这些价值。",
+    "openGraphTitle": "Altong | 知识共享平台",
+    "openGraphDescription": "Altong 是一个收益型知识共享平台，为互联网上的所有知识和信息赋予价值，并与贡献者分享这些价值。",
+    "siteName": "Altong",
+    "image": "https://www.altong.com/image/V2/Notice/og-image.png"
+  },
+  "ja": {
+    "locale": "ja_JP",
+    "title": "Altong :: 知識共有プラットフォーム",
+    "description": "Altongは、インターネット上のすべての知識・情報に価値を与え、その価値を貢献者と共有する収益型知識共有プラットフォームです。",
+    "openGraphTitle": "Altong | 知識共有プラットフォーム",
+    "openGraphDescription": "Altongは、インターネット上のすべての知識・情報に価値を与え、その価値を貢献者と共有する収益型知識共有プラットフォームです。",
+    "siteName": "Altong",
+    "image": "https://www.altong.com/image/V2/Notice/og-image.png"
+  },
+  "vi": {
+    "locale": "vi_VN",
+    "title": "Altong :: Nền tảng chia sẻ kiến thức",
+    "description": "Altong là nền tảng chia sẻ kiến thức có thu nhập, gán giá trị cho mọi tri thức và thông tin trên internet và chia sẻ giá trị đó với người đóng góp.",
+    "openGraphTitle": "Altong | Nền tảng chia sẻ kiến thức",
+    "openGraphDescription": "Altong là nền tảng chia sẻ kiến thức có thu nhập, gán giá trị cho mọi tri thức và thông tin trên internet và chia sẻ giá trị đó với người đóng góp.",
+    "siteName": "Altong",
+    "image": "https://www.altong.com/image/V2/Notice/og-image-vi.png"
+  }
+}
